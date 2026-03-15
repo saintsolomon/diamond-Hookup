@@ -1,0 +1,8 @@
+{
+  "name": "Diamond Hookup",
+  "description": "The world's most exclusive dating community for elite singles seeking meaningful hookups and luxury connections.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
